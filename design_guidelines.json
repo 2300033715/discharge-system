@@ -1,0 +1,141 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Discharge IQ",
+      "persona": "E1: The Anti-AI Designer",
+      "tone": "Trustworthy, Clinical, Human-Centric, Precise",
+      "theme_mode": "light",
+      "principles": [
+        "Clarity over Decoration: Medical data must be legible instantly.",
+        "Density for Pros, Space for Patients: Clinicians need high-density grids; Patients need reading room.",
+        "Emotional Safety: Use calming blues and warm greys. Avoid 'Danger Red' unless critical.",
+        "The 'Paper' Metaphor: The Patient View should feel like a high-end physical letter, not a database row."
+      ]
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Outfit, sans-serif",
+        "body": "Public Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold",
+        "p": "text-base leading-relaxed text-slate-600",
+        "small": "text-sm font-medium text-slate-500",
+        "label": "text-xs font-semibold uppercase tracking-wider text-slate-400"
+      },
+      "imports": [
+        "@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Public+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0F172A", 
+          "foreground": "#F8FAFC"
+        },
+        "brand": {
+          "50": "#f0f9ff",
+          "100": "#e0f2fe",
+          "500": "#0ea5e9",
+          "600": "#0284c7",
+          "900": "#0c4a6e"
+        },
+        "background": {
+          "DEFAULT": "#F8FAFC",
+          "paper": "#FFFFFF",
+          "subtle": "#F1F5F9"
+        },
+        "semantic": {
+          "success": "#10b981",
+          "warning": "#f59e0b",
+          "critical": "#ef4444",
+          "info": "#3b82f6"
+        }
+      },
+      "usage_rules": {
+        "text_primary": "text-slate-900",
+        "text_secondary": "text-slate-500",
+        "border_subtle": "border-slate-200",
+        "bg_app": "bg-slate-50"
+      }
+    },
+    "layout_strategies": {
+      "clinician_dashboard": {
+        "type": "high_density_grid",
+        "structure": "Sidebar (fixed 64px/240px) + Main Content (scrollable)",
+        "grid": "grid-cols-12 gap-4",
+        "card_style": "bg-white border border-slate-200 shadow-sm rounded-lg p-4"
+      },
+      "patient_view": {
+        "type": "focused_reading_column",
+        "structure": "Single Column, Centered, Max-Width 800px",
+        "spacing": "Generous vertical gaps (gap-8 or gap-12)",
+        "card_style": "bg-white border-0 shadow-[0_4px_24px_rgba(0,0,0,0.04)] rounded-xl p-8 md:p-12"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-slate-900 text-white hover:bg-slate-800 shadow-sm rounded-md px-4 py-2 text-sm font-medium transition-all active:scale-95",
+        "secondary": "bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 hover:border-slate-300 rounded-md px-4 py-2 text-sm font-medium transition-all",
+        "ghost": "text-slate-600 hover:bg-slate-100 hover:text-slate-900 rounded-md px-3 py-2 text-sm font-medium transition-colors"
+      },
+      "cards": {
+        "dashboard": "bg-white border border-slate-100 shadow-sm rounded-xl overflow-hidden hover:shadow-md transition-shadow duration-300",
+        "medical_record": "bg-white border-l-4 border-l-brand-500 border-y border-r border-slate-100 shadow-sm rounded-r-lg p-5"
+      },
+      "inputs": {
+        "default": "flex h-10 w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      },
+      "badges": {
+        "success": "inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-slate-900 focus:ring-offset-2 text-emerald-700",
+        "warning": "inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700",
+        "critical": "inline-flex items-center rounded-full border border-red-200 bg-red-50 px-2.5 py-0.5 text-xs font-semibold text-red-700",
+        "neutral": "inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-xs font-semibold text-slate-600"
+      }
+    },
+    "visual_assets": {
+      "icons": {
+        "library": "lucide-react",
+        "style": "stroke-width={1.5} className='text-slate-500'"
+      },
+      "images": {
+        "avatars": {
+          "doctor_male": "https://images.unsplash.com/photo-1612943705904-e2e101abcd19?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHw0fHxkb2N0b3IlMjBwb3J0cmFpdCUyMHByb2Zlc3Npb25hbCUyMGhvc3BpdGFsfGVufDB8fHx8MTc3MTU4MzQ3NHww&ixlib=rb-4.1.0&q=85",
+          "doctor_female": "https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+          "patient_elderly": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=2070",
+          "patient_young": "https://images.unsplash.com/photo-1546484654-06630968ae41?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHx5b3VuZyUyMHdvbWFuJTIwcGF0aWVudCUyMHBvcnRyYWl0JTIwZ2xhc3Nlc3xlbnwwfHx8fDE3NzE1ODM0NzN8MA&ixlib=rb-4.1.0&q=85"
+        },
+        "placeholders": {
+            "hero_abstract": "https://images.unsplash.com/photo-1737276817365-56a2e5012219?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG1lZGljYWwlMjBETkElMjBoZWxpeCUyMGNsZWFuJTIwd2hpdGUlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTU4MzQ3NXww&ixlib=rb-4.1.0&q=85"
+        }
+      }
+    },
+    "accessibility": {
+      "rules": [
+        "Contrast Ratio: Ensure all text is at least 4.5:1 against background.",
+        "Focus States: Visible ring-2 ring-offset-2 for keyboard navigation.",
+        "Semantic HTML: Use <main>, <article>, <section>, <aside> correctly.",
+        "ARIA: Use aria-label on icon-only buttons."
+      ]
+    },
+    "universal_guidelines": [
+       "Do not use gradients for text or heavy backgrounds. Keep it matte and clean.",
+       "Use white space to separate data groups instead of borders where possible.",
+       "All interactive elements must have a transition-all duration-200.",
+       "NEVER use generic 'Lorem Ipsum'. Use realistic medical data (e.g., 'Hypertension', 'Lisinopril 10mg', 'Dr. Sarah Chen').",
+       "Ensure mobile responsiveness for all tables (use overflow-x-auto)."
+    ]
+  },
+  "instructions_to_main_agent": {
+    "step_1": "Install dependencies: `npm install lucide-react clsx tailwind-merge framer-motion date-fns`",
+    "step_2": "Update `tailwind.config.js` to include the new colors and fonts.",
+    "step_3": "Update `index.css` with the font imports.",
+    "step_4": "Create a `Layout` component that handles the Sidebar (Clinician) vs Navbar (Patient) logic.",
+    "step_5": "Build the `PatientCard` and `MedicalRecordEntry` components first, as they are the building blocks.",
+    "step_6": "Implement the `SummaryGenerator` using a mock AI service or the real one if keys provided.",
+    "step_7": "Ensure `data-testid` attributes are on all buttons and inputs."
+  }
+}
